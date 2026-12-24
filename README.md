@@ -31,7 +31,7 @@ Expected graduation: **2028**
 ## 🤝 Connect with Me
 
 - LinkedIn: [Vikash Kumar Rajbhar](https://www.linkedin.com/in/vikash-kumar-rajbhar-373426257)
-- GitHub: [vikash-RV](https://github.com/vikash-RV)
+- GitHub: [vikash-rajbhar](https://github.com/vikash-rajbhar)
 
 ---
 
