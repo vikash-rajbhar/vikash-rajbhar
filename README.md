@@ -18,7 +18,7 @@ I'm a Computer Science and Engineering student at **SR Institute of Management a
 
 ## 🚀 Featured Project
 
-### Reboot Your Body — Doctor Appointment Website
+### [Reboot Your Body — Doctor Appointment Website](https://github.com/vikash-rajbhar/reboot-your-body)
 A responsive doctor appointment website frontend built with **HTML, CSS and JavaScript**. The project focuses on a clean user interface and a simple appointment-booking experience.
 
 ## 🎓 Education
